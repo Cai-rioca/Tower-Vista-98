@@ -1,0 +1,29 @@
+<footer class="taskbar">
+<!-- Botão Iniciar com link direto -->
+<button class="start-btn" (click)="onStartClick()">
+<img [src]="systemIcons.start" width="16" alt="Start">
+<span>Iniciar</span>
+</button>
+
+<div class="task-divider"></div>
+
+<!-- Lista de tarefas com o ícone do Utopia Smiley -->
+
+<div class="active-tasks">
+@for (task of activeTasks; track task.id) {
+<div class="task" [class.active]="task.isActive">
+<img [src]="task.icon" width="16" alt="Task Icon">
+<span>{{ task.label }}</span>
+</div>
+}
+</div>
+
+<!-- System Tray com ícone de volume estável -->
+
+<div class="system-tray">
+<div class="tray-icons">
+<img [src]="systemIcons.volume" width="14" alt="Volume">
+</div>
+<span class="clock-display">{{ clock() }}</span>
+</div>
+</footer>

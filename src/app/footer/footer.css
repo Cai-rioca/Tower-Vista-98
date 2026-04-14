@@ -1,0 +1,98 @@
+/* Barra de tarefas principal */
+.taskbar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 28px;
+  background-color: #c0c0c0;
+  border-top: 2px solid #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 2px;
+  gap: 4px;
+  box-sizing: border-box;
+  z-index: 10000;
+  font-family: "MS Sans Serif", "Tahoma", sans-serif;
+}
+
+/* Botão Iniciar */
+.start-btn {
+  height: 22px;
+  border: 2px solid;
+  border-color: #ffffff #808080 #808080 #ffffff;
+  background-color: #c0c0c0;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 6px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.start-btn:active {
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 1px 5px 0 7px;
+}
+
+/* Divisor vertical */
+.task-divider {
+  width: 2px;
+  height: 20px;
+  background-color: #808080;
+  border-right: 1px solid #ffffff;
+  margin: 0 2px;
+}
+
+/* Container das tarefas */
+.active-tasks {
+  flex: 1;
+  display: flex;
+  gap: 4px;
+  overflow: hidden;
+}
+
+/* Ícone de tarefa na barra */
+.task {
+  width: 160px;
+  height: 22px;
+  background-color: #c0c0c0;
+  border: 2px solid;
+  border-color: #ffffff #808080 #808080 #ffffff;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 6px;
+  user-select: none;
+}
+
+.task.active {
+  background-color: #e0e0e0;
+  border-color: #808080 #ffffff #ffffff #808080;
+  font-weight: bold;
+}
+
+/* System Tray */
+.system-tray {
+  border: 2px solid;
+  border-color: #808080 #ffffff #ffffff #808080;
+  padding: 0 8px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  background-color: #c0c0c0;
+}
+
+.tray-icons {
+  display: flex;
+  align-items: center;
+}
+
+.clock-display {
+  min-width: 40px;
+  text-align: center;
+}

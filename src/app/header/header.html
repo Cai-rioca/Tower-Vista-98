@@ -1,0 +1,23 @@
+<!-- Container principal dos ícones da área de trabalho -->
+
+<div class="desktop-icons">
+
+<!-- Loop pelos ícones definidos no TypeScript -->
+
+@for (icon of desktopIcons; track icon.id) {
+<div class="icon"
+[class.active-game]="icon.isActive"
+(dblclick)="openFolder(icon.id)"
+tabindex="0">
+
+  <!-- Imagem do ícone com as URLs clássicas -->
+  <img [src]="icon.iconUrl" [alt]="icon.label">
+  
+  <!-- Label do ícone com sombra e estilo Win98 -->
+  <span>{{ icon.label }}</span>
+</div>
+
+
+}
+
+</div>

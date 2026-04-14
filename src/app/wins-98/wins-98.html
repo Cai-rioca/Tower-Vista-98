@@ -1,0 +1,29 @@
+<div class="wins-98-container">
+
+@if (isVisible()) {
+<div class="window game-view">
+<div class="title-bar">
+<div class="title-bar-text">ASCII Protocol - Map Engine</div>
+<div class="title-bar-controls">
+<button aria-label="Minimize"></button>
+<button aria-label="Maximize"></button>
+<button aria-label="Close" (click)="onCloseWindow()"></button>
+</div>
+</div>
+
+  <div class="window-body">
+    <div class="canvas-viewport">
+      <canvas #gameCanvas></canvas>
+    </div>
+    
+    <div class="status-bar">
+      <div class="status-field">SISTEMA: OK</div>
+      <div class="status-field">MAPA: DEFAULT.tdm</div>
+    </div>
+  </div>
+</div>
+
+
+}
+
+</div>

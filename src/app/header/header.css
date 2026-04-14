@@ -1,0 +1,58 @@
+/* Container principal dos ícones na área de trabalho */
+.desktop-icons {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  width: fit-content;
+  height: 100%;
+  pointer-events: auto;
+}
+
+/* Estilo individual de cada ícone */
+.icon {
+  width: 75px;
+  text-align: center;
+  color: white;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Ajuste da imagem do ícone */
+.icon img {
+  width: 32px;
+  height: 32px;
+  margin-bottom: 4px;
+  /* Sombra para dar profundidade sobre o fundo Teal */
+  filter: drop-shadow(1px 1px 0px rgba(0, 0, 0, 0.8));
+}
+
+/* Texto abaixo do ícone */
+.icon span {
+  font-family: "MS Sans Serif", "Tahoma", sans-serif;
+  font-size: 11px;
+  text-shadow: 1px 1px #000;
+  line-height: 1.2;
+  padding: 2px 4px;
+  display: block;
+  word-wrap: break-word;
+}
+
+/* Efeito de seleção clássico do Windows 98 (Dotted + Blue Background) */
+.icon:active span {
+  background-color: #000080; /* Azul Marinho clássico */
+  outline: 1px dotted #fff;
+}
+
+/* Destaque opcional para o ícone do jogo */
+.active-game img {
+  filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.6));
+}
+
+/* Estilo de foco para acessibilidade e feedback visual */
+.icon:focus {
+  outline: none;
+}
